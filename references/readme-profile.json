@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 310｜Spirit Field: keeps the photo and draws not the object but the feeling behind it — solitude, distance, watching, journey, time, memory — as one minimal abstract emblem: a large, nearly single-colour biomorphic field built from circles, arcs, irregular organic shapes, cut planes and gaps, holding one very small, highly recognisable focal shape in a vivid accent colour (a warm orange in deep green, gold in grey-blue, coral on off-white). Matte pigment, soft paper grain and a light screenprint feel, very low information density, and at most a very short note in a small modern type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-310 or asks for a poetic biomorphic abstract emblem, negative-space symbol or chromatic-accent mark from a photo.",
-  "short_description": "精神场域：把照片背后的情绪画成一大块有机形体里一个极小的亮色焦点",
+  "short_description": "大圆块包小景·负空间构图·剧场海报：把照片背后的情绪画成一大块有机形体里一个极小的亮色焦点",
   "zh-CN": {
-    "name": "精神场域",
+    "name": "大圆块包小景·负空间构图·剧场海报",
+    "old_name": "精神场域",
+    "open": "风景拍得太满，做海报怕乱？用大块的哑光色面把画面兜住，里头藏着指甲大一点的焦点。",
+    "points": [
+      {
+        "title": "绿拱门领着眼睛往里钻",
+        "text": "林荫土路那张，原照里树冠在头顶合拢，尽头有辆车。成品用深绿套出了层层拱门，你的视线先撞上外圈，顺着变窄的弧线往里钻，最后停在洞口的橙色小车上。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "红圆和红线隔空搭上话",
+        "text": "赛车那张，小白车贴着黑半圆的底边往前冲，车尾拉出笔直的红光。黑半圆里的橘红圆悬在车的右上方，没挨着，可两处颜色一样，隔空一照应，底边的车和黑半圆就合成了一块。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "提示词里有个词叫「色彩锚点」，专门管画面里最跳的那点小色块。写的时候先铺开大片低饱和的底色，把亮色只留给极小的主角。像雪山木屋那张，灰绿里就只点亮了一排暖窗。",
+    "trick_prompt": "极简象征海报，米白纸面丝网印刷质感。用低饱和哑光大色块做背景，包住极小的主体；把亮色作色彩锚点，只点在主体局部。",
+    "when": "环境很大、主角很小的照片：林间尽头的车、雪坡上的小屋，或者池里泡澡的人。",
     "tagline": "保留原照片，让一大块有机形体包着一个极小的亮色焦点，画出照片背后的情绪。",
     "look": "照片保持原样，设计部分不画具体物体，而是画它背后的感觉，比如孤独、距离、守望、旅程或时间。一大块接近单色的有机形体或弧线占住画面，用圆、弧、切面和缝隙分出秩序；里面或旁边放一个极小、一眼能认出的主体，用一点鲜明的颜色点亮，比如深绿里的暖橙、灰蓝里的金黄、米白上的珊瑚色。表面是哑光颜料、细纸纹和轻微丝网感，信息极少；文字最多是一行很短的小注。",
     "traits": ["有机抽象", "大形包小", "负空间", "丝网纸感", "低密度"],

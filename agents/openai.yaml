@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 310"
-  short_description: "精神场域：把照片背后的情绪画成一大块有机形体里一个极小的亮色焦点"
+  short_description: "大圆块包小景·负空间构图·剧场海报：把照片背后的情绪画成一大块有机形体里一个极小的亮色焦点"
   default_prompt: "Use $xxd-panel-310 to turn my photo into Spirit Field artwork."
