@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 310｜Spirit Field: keeps the photo and draws not the object but the feeling behind it — solitude, distance, watching, journey, time, memory — as one minimal abstract emblem: a large, nearly single-colour biomorphic field built from circles, arcs, irregular organic shapes, cut planes and gaps, holding one very small, highly recognisable focal shape in a vivid accent colour (a warm orange in deep green, gold in grey-blue, coral on off-white). Matte pigment, soft paper grain and a light screenprint feel, very low information density, and at most a very short note in a small modern type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-310 or asks for a poetic biomorphic abstract emblem, negative-space symbol or chromatic-accent mark from a photo.",
+  "skill_description": "XXD Panel 310｜Broad Shapes, Tiny Scene · Negative Space · Theatre Poster: keeps the photo and draws not the object but the feeling behind it — solitude, distance, watching, journey, time, memory — as one minimal abstract emblem: a large, nearly single-colour biomorphic field built from circles, arcs, irregular organic shapes, cut planes and gaps, holding one very small, highly recognisable focal shape in a vivid accent colour (a warm orange in deep green, gold in grey-blue, coral on off-white). Matte pigment, soft paper grain and a light screenprint feel, very low information density, and at most a very short note in a small modern type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-310 or asks for a poetic biomorphic abstract emblem, negative-space symbol or chromatic-accent mark from a photo. Formerly Spirit Field.",
   "short_description": "大圆块包小景·负空间构图·剧场海报：把照片背后的情绪画成一大块有机形体里一个极小的亮色焦点",
   "zh-CN": {
     "name": "大圆块包小景·负空间构图·剧场海报",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Spirit Field",
+    "name": "Broad Shapes, Tiny Scene · Negative Space · Theatre Poster",
+    "old_name": "Spirit Field",
+    "open": "A landscape photo can feel too full for a poster. Use broad matte colour fields to hold the scene, with a focal point no bigger than a fingernail tucked inside.",
+    "points": [
+      {
+        "title": "Green arches draw the eye in",
+        "text": "In the tree-lined dirt road image, the original photo has a canopy closing overhead and a car at the far end. The finished image uses deep green overprints to build arch after arch. Your eye hits the outer ring first, follows the narrowing curves inward, then stops at the small orange car in the opening.",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "The red circle and line answer each other",
+        "text": "In the racing image, the small white car races forward along the base of a black semicircle, with a straight red streak extending along the base behind it. An orange-red circle hangs inside the black semicircle, above and to the right of the car. They don't touch, but the matching colour links them across the gap, joining the car and the black semicircle into one shape.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "One useful prompt term is “Colour Anchor”. It picks out the small patch of colour that stands out most. Start with a broad, muted background and save the bright colour for a tiny focal point. In the snow-covered mountain cabin image, a row of warm windows is the only bright spot in the grey-green scene.",
+    "trick_prompt": "Minimalist symbolic poster, screenprinted on warm ivory paper. Use large, muted matte colour fields for the background, enclosing a tiny subject; use a bright colour as a Colour Anchor, placed only on part of the subject.",
+    "when": "Photos with a vast setting and a tiny subject: a car at the end of a forest road, a cabin on a snowy slope, or someone soaking in a pool.",
     "tagline": "Keeps your photo and wraps one tiny bright focal point in a large organic shape to show the feeling behind it.",
     "look": "The photo stays as it is. The design does not draw a particular object but the feeling behind it, such as solitude, distance, watching, a journey or time. One large, nearly single-colour organic form or arc fills the space, ordered by circles, curves, cut planes and gaps; inside or beside it sits a very small, instantly recognisable subject lit by one vivid colour, like warm orange in deep green, gold in grey-blue or coral on off-white. The surface is matte pigment with fine paper grain and a light screenprint feel, carrying very little information; text is at most one very short small note.",
     "traits": ["Biomorphic abstraction", "Large form holds small", "Negative space", "Screenprint paper", "Low density"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "精神の場",
-    "tagline": "写真はそのままに、大きな有機的な形でごく小さな明るい焦点を包み、写真の奥にある気持ちを描きます。",
+    "name": "大きな色面で包む・ネガティブスペース構図・劇場ポスター",
+    "old_name": "精神の場",
+    "open": "風景を画面いっぱいに撮ると、ポスターにしたときごちゃつきそうですか。マットな色面を大きく置いて画面を包み、その中に、爪ほどの小さな焦点を隠します。",
+    "points": [
+      {
+        "title": "緑のアーチが視線を奥へ導く",
+        "text": "林の中の土の道の絵は、元の写真では樹冠が頭上で合わさり、その先に車が見えます。完成した絵は濃い緑でアーチを幾重にも重ねています。視線はまずいちばん外側のアーチに引きつけられ、幅が狭まる弧に沿って奥へ進み、最後は開口部にある小さなオレンジ色の車に留まります。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "赤い円と線が離れて呼応する",
+        "text": "レーシングカーの絵では、小さな白い車が黒い半円の下辺に沿って走り、車の後ろには、まっすぐな赤い光が伸びています。黒い半円の中の橙赤色の円は、車の右上に浮かんでいます。接してはいませんが、同じ色が離れた場所で呼応し、下辺の車と黒い半円をひとつにまとめています。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "プロンプトには「色のアンカー」という言葉があります。画面でいちばん目立つ小さな色のかたまりを指定する言葉です。まず彩度を抑えた色を広く敷き、明るい色はごく小さな主役だけに使います。雪山の小屋の絵では、灰緑色の中で暖かな窓が一列だけ明るくなっています。",
+    "trick_prompt": "ミニマルな象徴的ポスター、生成り色の紙にシルクスクリーン印刷の質感。彩度を抑えたマットな大きな色面を背景に使い、ごく小さな主役を包む。明るい色を色のアンカーとして使い、主役の一部だけに置く。",
+    "when": "周囲が広く、主役が小さい写真に。林の奥の車、雪の斜面の小屋、湯につかる人などです。",
+    "tagline": "元の写真を残し、大きな有機的な形でごく小さな明るい焦点を包み、写真の奥にある感情を描きます。",
     "look": "写真はそのまま残し、デザイン側は具体的な物ではなく、その奥にある感覚、たとえば孤独、距離、見守ること、旅、時間を描きます。ほぼ単色の大きな有機的な形や弧が空間を占め、円、曲線、切り取られた面、すき間で秩序をつくります。その中か脇に、ひと目でわかるごく小さな主役を置き、鮮やかな一色で灯します。深い緑の中の暖かいオレンジ、灰青の中の金色、生成りの上のコーラルといった具合です。表面はマットな顔料に細かな紙の粒子と軽いシルクスクリーンの感触があり、情報はごくわずか。文字はあっても短い小さな注記一行です。",
-    "traits": ["有機的抽象", "大きな形が小さな点を包む", "ネガティブスペース", "シルクスクリーンと紙", "低い密度"],
+    "traits": ["有機的な抽象", "大きな形で小さな焦点を包む", "ネガティブスペース", "シルクスクリーンの紙の質感", "低密度"],
     "good": [
       "大きな環境の中に小さな主役がいる写真：雪原のひとり、海の小舟、谷間の小屋",
       "見守る、隔たる、待つといった気配のある場面：窓辺に立つ人、街灯の下の猫、遠くの灯台",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "정신의 장",
-    "tagline": "원래 사진은 그대로 두고, 커다란 유기적 형태로 아주 작은 밝은 초점을 감싸 사진 속 감정을 그립니다.",
+    "name": "큰 색면 속 작은 풍경 · 네거티브 스페이스 · 극장 포스터",
+    "old_name": "정신의 장",
+    "open": "풍경을 너무 꽉 채워 찍으면 포스터가 복잡해질까 걱정되나요? 무광의 큰 색면으로 화면을 감싸고, 그 안에 손톱만 한 초점을 숨겨 보세요.",
+    "points": [
+      {
+        "title": "초록 아치가 시선을 안쪽으로 이끌어요",
+        "text": "가로수 터널 흙길 그림은 원본 사진에서 나무 꼭대기가 머리 위로 맞닿고, 끝에 차 한 대가 있어요. 완성 그림은 짙은 초록색으로 아치가 여러 겹 이어지는 듯 표현했어요. 시선은 바깥쪽 아치에 먼저 닿고, 좁아지는 곡선을 따라 안으로 들어가다 마지막에는 아치 끝의 작은 주황색 차에 머물러요.",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "빨간 원과 빨간 선이 멀리서 말을 걸어요",
+        "text": "레이싱카 그림은 작은 흰 차가 검은 반원의 아래쪽 가장자리를 따라 앞으로 달리고, 차 뒤로 곧은 빨간 빛줄기가 뻗어요. 검은 반원 안의 주황빛 빨간 원은 차 오른쪽 위에 떠 있어요. 둘은 닿지 않지만 같은 색이라 서로 호응하고, 아래쪽 가장자리의 차와 검은 반원이 한 덩어리처럼 보여요.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "프롬프트에 '색채 앵커'라는 말이 있어요. 화면에서 가장 눈에 띄는 작은 색 덩어리를 맡는 말이에요. 먼저 채도가 낮은 바탕색을 넓게 깔고, 선명한 색은 아주 작은 주인공에게만 남겨 두세요. 눈 덮인 산장 그림처럼 회녹색 바탕에 따뜻한 창문 한 줄만 밝혀 두면 돼요.",
+    "trick_prompt": "미니멀한 상징 포스터, 미색 종이 표면에 실크스크린으로 인쇄한 질감. 채도가 낮은 무광의 큰 색면을 배경으로 써서 아주 작은 주인공을 감싸기. 선명한 색은 색채 앵커로 삼아 주인공의 일부에만 찍기.",
+    "when": "주변은 넓고 주인공은 작은 사진에 잘 어울려요. 숲길 끝의 차, 눈 덮인 비탈의 작은 집, 또는 탕에 몸을 담근 사람 같은 장면이에요.",
+    "tagline": "원본 사진은 그대로 두고, 커다란 자연스러운 형태로 아주 작은 밝은 초점을 감싸 사진 뒤에 숨은 감정을 그려요.",
     "look": "사진은 그대로 두고, 디자인 쪽은 구체적인 물건이 아니라 그 뒤의 감각, 예컨대 고독, 거리, 지켜봄, 여정, 시간을 그립니다. 거의 단색인 커다란 유기적 형태나 호가 공간을 차지하고, 원, 곡선, 잘린 면, 틈으로 질서를 만듭니다. 그 안이나 곁에 한눈에 알아볼 수 있는 아주 작은 주인공을 두고 선명한 한 가지 색으로 밝힙니다. 짙은 초록 속 따뜻한 주황, 회청색 속 금빛, 미색 위의 코랄 같은 식입니다. 표면은 무광 안료에 고운 종이 결과 가벼운 실크스크린 느낌이 있고 정보는 아주 적으며, 글자는 있어도 짧은 작은 주석 한 줄입니다.",
-    "traits": ["유기적 추상", "큰 형태가 작은 점을 품음", "음형 공간", "실크스크린과 종이", "낮은 밀도"],
+    "traits": ["유기적 추상", "큰 형태 속 작은 초점", "여백 구도", "실크스크린 인쇄 같은 종이 질감", "낮은 밀도"],
     "good": [
       "큰 환경 속에 작은 주인공이 있는 사진: 설원 위의 한 사람, 바다 위 배 한 척, 골짜기의 오두막",
       "지켜봄, 거리, 기다림이 느껴지는 장면: 창가에 선 사람, 가로등 아래 고양이, 멀리 보이는 등대",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "حقل الروح",
-    "tagline": "يحتفظ بصورتك ويلفّ نقطة مضيئة صغيرة جداً بشكل عضوي كبير ليُظهر الإحساس الكامن وراءها.",
+    "name": "كتل كبيرة تحتضن مشهداً صغيراً · مساحة سلبية · ملصق مسرحي",
+    "old_name": "حقل الروح",
+    "open": "هل تخشى أن تبدو صورة المنظر مزدحمة إذا امتلأت تفاصيلها على الملصق؟ هنا تحتضن المشهد مساحات لونية كبيرة مطفأة اللمعان، وتختبئ في داخلها نقطة جذب لا تزيد على حجم ظفر الإصبع.",
+    "points": [
+      {
+        "title": "قوس أخضر يقود العين إلى الداخل",
+        "text": "في صورة الطريق الترابي تحت الأشجار، تلتقي تيجانها فوق الطريق، وتظهر سيارة عند نهايته في الصورة الأصلية. وفي العمل النهائي، تصنع درجات الأخضر الداكن أقواساً متعاقبة؛ تصطدم العين بالقوس الخارجي أولاً، ثم تتبع الانحناءات المتضيقة إلى الداخل، حتى تستقر عند السيارة البرتقالية الصغيرة في الفتحة.",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "دائرة حمراء وخط أحمر يتجاوبان عن بُعد",
+        "text": "في صورة سيارة السباق، تندفع السيارة البيضاء الصغيرة بمحاذاة الحافة السفلى لنصف دائرة سوداء، ويخرج من خلفها خط أحمر مستقيم. وتتعلّق دائرة برتقالية محمرة داخل نصف الدائرة السوداء، أعلى السيارة إلى يمينها. لا تلامسها، لكن تطابق اللون يصل بينهما من بعيد، فتغدو السيارة عند الحافة ونصف الدائرة السوداء شكلاً واحداً.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "في الموجّه كلمة «مرساة لونية»، وهي مخصّصة للبقعة اللونية الصغيرة الأكثر بروزاً في الصورة. ابدأ بمساحات واسعة منخفضة التشبّع، واترك اللون الزاهي لعنصر رئيسي صغير جداً. في صورة كوخ الجبل الثلجي، لا يضيء وسط الرمادي المخضر سوى صف من النوافذ الدافئة.",
+    "trick_prompt": "ملصق رمزي بسيط، ملمس طباعة بالشاشة الحريرية على ورق عاجي. خلفية من مساحات لونية كبيرة مطفأة ومنخفضة التشبّع تحيط بعنصر رئيسي صغير جداً؛ استخدم اللون الزاهي مرساة لونية، وضعه على جزء صغير من العنصر الرئيسي فقط.",
+    "when": "صور يكون فيها المكان واسعاً والعنصر الرئيسي صغيراً: سيارة عند نهاية طريق بين الأشجار، كوخ على منحدر ثلجي، أو شخص يستحم في بركة.",
+    "tagline": "يحافظ على الصورة الأصلية، ويحيط شكلٌ عضويٌّ كبيرٌ ببؤرةٍ مضيئةٍ صغيرةٍ جداً، ليُظهر الإحساس الكامن وراءها.",
     "look": "تبقى الصورة كما هي، ولا يرسم التصميم شيئاً بعينه بل الإحساس الذي وراءه، كالعزلة أو المسافة أو الترقّب أو الرحلة أو الزمن. يملأ المساحةَ شكلٌ عضوي كبير أو قوس بلون يكاد يكون واحداً، تنظّمه دوائر ومنحنيات ومستويات مقطوعة وفجوات؛ وفي داخله أو بجانبه عنصر صغير جداً يُعرف فوراً ويضيئه لون زاهٍ واحد، كالبرتقالي الدافئ وسط الأخضر الداكن، أو الذهبي وسط الأزرق الرمادي، أو المرجاني على الأبيض المائل للصفرة. السطح من صبغة مطفأة مع حبيبات ورق ناعمة وإحساس خفيف بالشاشة الحريرية، والمعلومات قليلة جداً، والنص في أقصى حد ملاحظة صغيرة قصيرة جداً.",
-    "traits": ["تجريد عضوي", "شكل كبير يحتضن صغيراً", "مساحة سالبة", "ورق وشاشة حريرية", "كثافة منخفضة"],
+    "traits": ["تجريد عضوي", "شكل كبير يحتضن صغيراً", "مساحة سلبية", "ملمس ورقي بطباعة الشاشة الحريرية", "كثافة منخفضة"],
     "good": [
       "صور فيها عنصر صغير في محيط واسع: شخص في سهل ثلجي، قارب في البحر، كوخ في وادٍ",
       "مشاهد فيها ترقّب أو مسافة أو انتظار: شخص عند النافذة، قطة تحت مصباح الشارع، منارة بعيدة",

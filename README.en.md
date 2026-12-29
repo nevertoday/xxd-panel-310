@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 310｜Spirit Field
+# XXD Panel 310｜Broad Shapes, Tiny Scene · Negative Space · Theatre Poster
 
 **Keeps your photo and wraps one tiny bright focal point in a large organic shape to show the feeling behind it.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A landscape photo can feel too full for a poster. Use broad matte colour fields to hold the scene, with a focal point no bigger than a fingernail tucked inside.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-04.png" alt="Green arches draw the eye in"><br><strong>Green arches draw the eye in</strong><br>In the tree-lined dirt road image, the original photo has a canopy closing overhead and a car at the far end. The finished image uses deep green overprints to build arch after arch. Your eye hits the outer ring first, follows the narrowing curves inward, then stops at the small orange car in the opening.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="The red circle and line answer each other"><br><strong>The red circle and line answer each other</strong><br>In the racing image, the small white car races forward along the base of a black semicircle, with a straight red streak extending along the base behind it. An orange-red circle hangs inside the black semicircle, above and to the right of the car. They don't touch, but the matching colour links them across the gap, joining the car and the black semicircle into one shape.</td>
+  </tr>
+</table>
+
+**Steal this trick:** One useful prompt term is “Colour Anchor”. It picks out the small patch of colour that stands out most. Start with a broad, muted background and save the bright colour for a tiny focal point. In the snow-covered mountain cabin image, a row of warm windows is the only bright spot in the grey-green scene.
+
+Copy this line:
+
+> Minimalist symbolic poster, screenprinted on warm ivory paper. Use large, muted matte colour fields for the background, enclosing a tiny subject; use a bright colour as a Colour Anchor, placed only on part of the subject.
+
+**When to use it:** Photos with a vast setting and a tiny subject: a car at the end of a forest road, a cabin on a snowy slope, or someone soaking in a pool.
+
+**Formerly:** Spirit Field<br>**Keywords:** Biomorphic abstraction · Large form holds small · Negative space · Screenprint paper · Low density
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 310 prompt.
 
-- **What it looks like:** The photo stays as it is. The design does not draw a particular object but the feeling behind it, such as solitude, distance, watching, a journey or time. One large, nearly single-colour organic form or arc fills the space, ordered by circles, curves, cut planes and gaps; inside or beside it sits a very small, instantly recognisable subject lit by one vivid colour, like warm orange in deep green, gold in grey-blue or coral on off-white. The surface is matte pigment with fine paper grain and a light screenprint feel, carrying very little information; text is at most one very short small note.
-- **Keywords:** Biomorphic abstraction · Large form holds small · Negative space · Screenprint paper · Low density
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
